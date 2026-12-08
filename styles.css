@@ -61,3 +61,12 @@ footer{background:var(--green);color:#fff}footer p{color:#e1f3e7}
 .training-focus h3{font-size:20px;margin:0 0 10px}
 .training-focus p{font-size:16px;line-height:1.8;margin:0;max-width:880px}
 @media(max-width:720px){.training-focus{padding:23px}.monthly-options{grid-template-columns:1fr}}
+
+/* User-controlled video, sized for desktop and mobile. */
+.video-section{background:var(--blue);color:#fff}
+.video-section .eyebrow{color:var(--lime)}
+.video-section .section-heading>p{color:#e2eaf7}
+.training-video{margin:0}
+.training-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#071e17;object-fit:contain;border:1px solid #ffffff45}
+.training-video video:focus-visible{outline:3px solid var(--lime);outline-offset:5px}
+.training-video figcaption{font-size:14px;line-height:1.7;color:#e2eaf7;margin-top:16px;max-width:850px}
