@@ -42,3 +42,5 @@ footer{background:var(--green);color:#fff}footer p{color:#e1f3e7}
 .gallery figure:nth-child(3) figcaption{background:var(--lime);color:var(--blue)}
 @media(max-width:1000px){.header nav{gap:13px}.brand{font-size:15px}.gallery img{height:350px}.photo-card{height:230px}}
 @media(max-width:720px){.brand{font-size:17px}.header nav{gap:22px}.hero-art{height:560px}.hero-art>img{object-position:50% 43%}.art-label{font-size:11px}.gallery-grid{grid-template-columns:1fr;gap:26px}.gallery img{height:auto;max-height:620px;object-fit:contain}.photo-card{height:310px}.hero-foot{font-size:11px}.hero-actions{flex-wrap:wrap}.principles{grid-template-columns:1fr}.principles h3{font-size:18px}.principles p{font-size:16px}}
+
+.hero>*{min-width:0}.hero-art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero-art{min-height:690px}@media(max-width:1000px){.hero-art{min-height:620px}}@media(max-width:720px){.hero-art{min-height:0;height:560px}}
